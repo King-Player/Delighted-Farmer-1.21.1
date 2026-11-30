@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "delighted_farmer:item/chili_pepper"
+  }
+}

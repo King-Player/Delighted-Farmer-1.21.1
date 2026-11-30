@@ -1,0 +1,37 @@
+package net.kingplayer.delighted_farmer.item;
+
+import net.kingplayer.delighted_farmer.DelightedFarmer;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+import java.util.function.Supplier;
+
+public class CreativeTabs {
+    public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB =
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, DelightedFarmer.MODID);
+
+    public static final Supplier<CreativeModeTab> MILK_ITEMS_TAB = CREATIVE_MODE_TAB.register("milk_items_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(MilkItems.GOATMILK.get()))
+                    .withTabsBefore(ResourceLocation.fromNamespaceAndPath(DelightedFarmer.MODID, "crop_items_tab"))
+                    .title(Component.translatable("creativetab.delighted_farmer.milk_items"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(MilkItems.GOATMILK);
+                        output.accept(MilkItems.SNIFFERMILK);
+                    }).build());
+
+    public static final Supplier<CreativeModeTab> CROP_ITEMS_TAB = CREATIVE_MODE_TAB.register("crop_items_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(CropItems.CHILIPEPPER.get()))
+                    .title(Component.translatable("creativetab.delighted_farmer.crop_items"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(CropItems.CHILIPEPPER);
+                    }).build());
+
+    public static void register(IEventBus eventBus) {
+        CREATIVE_MODE_TAB.register(eventBus);
+    }
+}

@@ -1,4 +1,4 @@
-package net.kingplayer.delightedfarmer;
+package net.kingplayer.delighted_farmer;
 
 import java.util.List;
 

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "net.kingplayer.delighted_farmer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RemoveMilkGoatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.0.1"
+}
