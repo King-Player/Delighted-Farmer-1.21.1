@@ -14,6 +14,9 @@ public class CropItems {
     public static final DeferredItem<Item> CHILIPEPPER = ITEMS.register("chili_pepper",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.5F).build())));
 
+    public static final DeferredItem<Item> PEANUT = ITEMS.register("peanut",
+            () -> new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(1F).build())));
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

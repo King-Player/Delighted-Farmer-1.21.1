@@ -2,6 +2,7 @@ package net.kingplayer.delighted_farmer.event;
 
 import net.kingplayer.delighted_farmer.DelightedFarmer;
 import net.kingplayer.delighted_farmer.item.MilkItems;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.animal.goat.Goat;
@@ -31,6 +32,7 @@ public class MilkAnimalEvent {
             }
             if (item != null) {
                 Player player = event.getEntity();
+                player.playSound(SoundEvents.GOAT_MILK, 1.0f, 1.0f);
                 player.swing(event.getHand());
                 ItemStack nonNullStack = ItemUtils.createFilledResult(stack, player, item.getDefaultInstance());
                 player.setItemInHand(event.getHand(), nonNullStack);

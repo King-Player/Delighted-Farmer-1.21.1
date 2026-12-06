@@ -29,6 +29,7 @@ public class CreativeTabs {
                     .title(Component.translatable("creativetab.delighted_farmer.crop_items"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(CropItems.CHILIPEPPER);
+                        output.accept(CropItems.PEANUT);
                     }).build());
 
     public static void register(IEventBus eventBus) {
