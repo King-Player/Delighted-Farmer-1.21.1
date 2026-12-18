@@ -1,6 +1,7 @@
 package net.kingplayer.delighted_farmer.item;
 
 import net.kingplayer.delighted_farmer.DelightedFarmer;
+import net.kingplayer.delighted_farmer.block.CropBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -25,11 +26,14 @@ public class CreativeTabs {
                     }).build());
 
     public static final Supplier<CreativeModeTab> CROP_ITEMS_TAB = CREATIVE_MODE_TAB.register("crop_items_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(CropItems.CHILIPEPPER.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(CropItems.CHILI_PEPPER.get()))
                     .title(Component.translatable("creativetab.delighted_farmer.crop_items"))
                     .displayItems((itemDisplayParameters, output) -> {
-                        output.accept(CropItems.CHILIPEPPER);
+                        output.accept(CropItems.CHILI_PEPPER);
+                        output.accept(CropItems.CHILI_PEPPER_SEEDS);
+                        output.accept(CropBlocks.CHILI_PEPPER_CRATE);
                         output.accept(CropItems.PEANUT);
+                        output.accept(CropBlocks.PEANUT_CRATE);
                     }).build());
 
     public static void register(IEventBus eventBus) {

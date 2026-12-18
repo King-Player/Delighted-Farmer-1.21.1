@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chili_pepper_crate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "delighted_farmer:chili_pepper_crate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "delighted_farmer:chili_pepper"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chili_pepper_crate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "delighted_farmer:chili_pepper"
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 package net.kingplayer.delighted_farmer;
 
+import net.kingplayer.delighted_farmer.block.CropBlocks;
 import net.kingplayer.delighted_farmer.fluid.MilkFluids;
 import net.kingplayer.delighted_farmer.item.CreativeTabs;
 import net.kingplayer.delighted_farmer.item.CropItems;
@@ -32,7 +33,9 @@ public class DelightedFarmer {
         CreativeTabs.register(modEventBus);
         MilkItems.register(modEventBus);
         MilkFluids.register(modEventBus);
+        CropBlocks.register(modEventBus);
         CropItems.register(modEventBus);
+
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
@@ -100,4 +103,5 @@ Pickles
 Other:
 Crushing recipe as manual create crusher:
 sugar, blaze, flour, bone, cinnamon
+Peanut Allergies for specific players
  */

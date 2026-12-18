@@ -8,6 +8,10 @@
 
   "creativetab.delighted_farmer.crop_items": "Delighted Farmer Crops",
   "item.delighted_farmer.chili_pepper": "Chili Pepper",
+  "item.delighted_farmer.chili_pepper_crate": "Chili Pepper Crate",
+  "block.delighted_farmer.chili_pepper_crate": "Chili Pepper Crate",
+  "item.delighted_farmer.chili_pepper_seeds": "Chili Pepper Seeds",
+  "block.delighted_farmer.chili_pepper_crop": "Chili Pepper Crop",
   "item.delighted_farmer.peanut": "Peanut"
 
 }
