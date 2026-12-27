@@ -19,7 +19,14 @@ public class CropItems {
 
 
     public static final DeferredItem<Item> PEANUT = ITEMS.register("peanut",
+            () -> new ItemNameBlockItem(CropBlocks.PEANUT_CROP.get(), new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(1F).build())));
+
+    public static final DeferredItem<Item> ASPARAGUS = ITEMS.register("asparagus",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(1F).build())));
+    public static final DeferredItem<Item> ASPARAGUS_SEEDS = ITEMS.register("asparagus_seeds",
+            () -> new ItemNameBlockItem(CropBlocks.ASPARAGUS_CROP.get(), new Item.Properties()));
+
+
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

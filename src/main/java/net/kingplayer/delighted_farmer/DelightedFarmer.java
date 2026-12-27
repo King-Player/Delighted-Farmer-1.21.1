@@ -1,7 +1,9 @@
 package net.kingplayer.delighted_farmer;
 
+import net.kingplayer.delighted_farmer.block.BushBlocks;
 import net.kingplayer.delighted_farmer.block.CropBlocks;
 import net.kingplayer.delighted_farmer.fluid.MilkFluids;
+import net.kingplayer.delighted_farmer.item.BushItems;
 import net.kingplayer.delighted_farmer.item.CreativeTabs;
 import net.kingplayer.delighted_farmer.item.CropItems;
 import net.kingplayer.delighted_farmer.item.MilkItems;
@@ -35,6 +37,8 @@ public class DelightedFarmer {
         MilkFluids.register(modEventBus);
         CropBlocks.register(modEventBus);
         CropItems.register(modEventBus);
+        BushBlocks.register(modEventBus);
+        BushItems.register(modEventBus);
 
 
         // Register ourselves for server and other game events we are interested in.

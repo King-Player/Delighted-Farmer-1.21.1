@@ -7,11 +7,27 @@
   "fluid.delighted_farmer.goat_milk": "Goat Milk",
 
   "creativetab.delighted_farmer.crop_items": "Delighted Farmer Crops",
+
   "item.delighted_farmer.chili_pepper": "Chili Pepper",
   "item.delighted_farmer.chili_pepper_crate": "Chili Pepper Crate",
   "block.delighted_farmer.chili_pepper_crate": "Chili Pepper Crate",
   "item.delighted_farmer.chili_pepper_seeds": "Chili Pepper Seeds",
   "block.delighted_farmer.chili_pepper_crop": "Chili Pepper Crop",
-  "item.delighted_farmer.peanut": "Peanut"
+
+  "item.delighted_farmer.peanut": "Peanut",
+  "item.delighted_farmer.peanut_crate": "Peanut Crate",
+  "block.delighted_farmer.peanut_crate": "Peanut Crate",
+  "block.delighted_farmer.peanut_crop": "Peanut Crop",
+
+  "item.delighted_farmer.asparagus": "Asparagus",
+  "item.delighted_farmer.asparagus_crate": "Asparagus Crate",
+  "block.delighted_farmer.asparagus_crate": "Asparagus Crate",
+  "item.delighted_farmer.asparagus_seeds": "Asparagus Seeds",
+  "block.delighted_farmer.asparagus_crop": "Asparagus Crop",
+
+  "item.delighted_farmer.coffee_cherry": "Coffee Cherry",
+  "item.delighted_farmer.coffee_cherry_crate": "Coffee Cherry Crate",
+  "block.delighted_farmer.coffee_cherry_crate": "Coffee Cherry Crate",
+  "block.delighted_farmer.coffee_bush":  "Coffee Bush"
 
 }

@@ -1,0 +1,24 @@
+{
+  "values": {
+    "delighted_farmer:asparagus": {
+      "can_villager_compost": true,
+      "chance": 0.35
+    },
+    "delighted_farmer:asparagus_seeds": {
+      "can_villager_compost": true,
+      "chance": 0.25
+    },
+    "delighted_farmer:chili_pepper": {
+      "can_villager_compost": true,
+      "chance": 0.35
+    },
+    "delighted_farmer:chili_pepper_seeds": {
+      "can_villager_compost": true,
+      "chance": 0.25
+    },
+    "delighted_farmer:peanut": {
+      "can_villager_compost": true,
+      "chance": 0.35
+    }
+  }
+}

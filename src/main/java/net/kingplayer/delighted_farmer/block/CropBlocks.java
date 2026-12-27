@@ -28,9 +28,19 @@ public class CropBlocks {
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(0.75f).sound(SoundType.WOOD).mapColor(MapColor.COLOR_BROWN)));
 
+    public static final DeferredBlock<Block> ASPARAGUS_CRATE = registerBlock("asparagus_crate",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(0.75f).sound(SoundType.WOOD).mapColor(MapColor.COLOR_GREEN)));
+
+
     public static final DeferredBlock<Block> CHILI_PEPPER_CROP = BLOCKS.register("chili_pepper_crop",
             () -> new Crops.ChilliPepperCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BEETROOTS)));
 
+    public static final DeferredBlock<Block> PEANUT_CROP = BLOCKS.register("peanut_crop",
+            () -> new Crops.PeanutCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.POTATOES)));
+
+    public static final DeferredBlock<Block> ASPARAGUS_CROP = BLOCKS.register("asparagus_crop",
+            () -> new Crops.AsparagusCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BEETROOTS)));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {

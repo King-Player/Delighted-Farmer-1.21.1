@@ -1,6 +1,7 @@
 package net.kingplayer.delighted_farmer.item;
 
 import net.kingplayer.delighted_farmer.DelightedFarmer;
+import net.kingplayer.delighted_farmer.block.BushBlocks;
 import net.kingplayer.delighted_farmer.block.CropBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -34,6 +35,11 @@ public class CreativeTabs {
                         output.accept(CropBlocks.CHILI_PEPPER_CRATE);
                         output.accept(CropItems.PEANUT);
                         output.accept(CropBlocks.PEANUT_CRATE);
+                        output.accept(CropItems.ASPARAGUS);
+                        output.accept(CropItems.ASPARAGUS_SEEDS);
+                        output.accept(CropBlocks.ASPARAGUS_CRATE);
+                        output.accept(BushItems.COFFEE_CHERRY);
+                        output.accept(BushBlocks.COFFEE_CHERRY_CRATE);
                     }).build());
 
     public static void register(IEventBus eventBus) {

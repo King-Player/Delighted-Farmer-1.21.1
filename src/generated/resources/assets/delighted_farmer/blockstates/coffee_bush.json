@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "delighted_farmer:block/coffee_cherry_stage0"
+    },
+    "age=1": {
+      "model": "delighted_farmer:block/coffee_cherry_stage1"
+    },
+    "age=2": {
+      "model": "delighted_farmer:block/coffee_cherry_stage2"
+    },
+    "age=3": {
+      "model": "delighted_farmer:block/coffee_cherry_stage3"
+    }
+  }
+}

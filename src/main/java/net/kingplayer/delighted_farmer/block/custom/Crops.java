@@ -13,7 +13,8 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class Crops {
-    public static class ChilliPepperCropBlock extends CropBlock {
+
+    public static class DelightedCropBlock extends CropBlock {
         public static final int MAX_AGE = 3;
         public static final IntegerProperty AGE = IntegerProperty.create("age", 0, 3);
         private static final VoxelShape[] SHAPE_BY_AGE = new VoxelShape[]{
@@ -22,18 +23,13 @@ public class Crops {
                 Block.box(0,0,0,16,6,16),
                 Block.box(0,0,0,16,8,16)};
 
-        public ChilliPepperCropBlock(Properties properties) {
+        public DelightedCropBlock(Properties properties) {
             super(properties);
         }
 
         @Override
         protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
             return SHAPE_BY_AGE[state.getValue(AGE)];
-        }
-
-        @Override
-        protected ItemLike getBaseSeedId() {
-            return CropItems.CHILI_PEPPER_SEEDS;
         }
 
         @Override
@@ -49,6 +45,35 @@ public class Crops {
         @Override
         protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
             builder.add(AGE);
+        }
+    }
+    public static class ChilliPepperCropBlock extends DelightedCropBlock{
+        public ChilliPepperCropBlock(Properties properties) {
+            super(properties);
+        }
+        @Override
+        protected ItemLike getBaseSeedId() {
+            return CropItems.CHILI_PEPPER_SEEDS;
+        }
+    }
+
+    public static class PeanutCropBlock extends DelightedCropBlock{
+        public PeanutCropBlock(Properties properties) {
+            super(properties);
+        }
+        @Override
+        protected ItemLike getBaseSeedId() {
+            return CropItems.PEANUT;
+        }
+    }
+
+    public static class AsparagusCropBlock extends DelightedCropBlock{
+        public AsparagusCropBlock(Properties properties) {
+            super(properties);
+        }
+        @Override
+        protected ItemLike getBaseSeedId() {
+            return CropItems.ASPARAGUS_SEEDS;
         }
     }
 }
